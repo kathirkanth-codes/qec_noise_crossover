@@ -1,0 +1,35 @@
+{
+  "distances": [
+    3,
+    5,
+    7
+  ],
+  "measurement_probabilities": [
+    0.01,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.13,
+    0.16
+  ],
+  "gate_scenarios": {
+    "gate_0p1_percent": 0.001,
+    "gate_0p5_percent": 0.005,
+    "gate_1p0_percent": 0.01
+  },
+  "shots_per_configuration": 10000,
+  "round_rule": "T=d",
+  "memory_basis": "Z",
+  "reset_flip_probability": 0.0,
+  "before_round_data_depolarization": 0.0,
+  "measurement_noise_scope": "Stim generated pre-measurement flips, including final data measurements",
+  "versions": {
+    "stim": "1.16.0",
+    "sinter": "1.16.0",
+    "pymatching": "2.4.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  }
+}

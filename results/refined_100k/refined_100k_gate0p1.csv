@@ -1,0 +1,9 @@
+Scenario,Distance,Syndrome_Rounds,Gate_Noise,Measurement_Noise,Shots,Logical_Failures,Logical_Failure_Probability,Decoder
+gate_0p1_percent,5,5,0.001,0.01,100000,71,0.00071,pymatching
+gate_0p1_percent,5,5,0.001,0.06,100000,4589,0.04589,pymatching
+gate_0p1_percent,5,5,0.001,0.08,100000,8578,0.08578,pymatching
+gate_0p1_percent,5,5,0.001,0.1,100000,13374,0.13374,pymatching
+gate_0p1_percent,7,7,0.001,0.01,100000,14,0.00014,pymatching
+gate_0p1_percent,7,7,0.001,0.06,100000,3479,0.03479,pymatching
+gate_0p1_percent,7,7,0.001,0.08,100000,8031,0.08031,pymatching
+gate_0p1_percent,7,7,0.001,0.1,100000,14166,0.14166,pymatching

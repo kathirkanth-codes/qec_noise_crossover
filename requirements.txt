@@ -1,0 +1,11 @@
+# Python 3.10 or newer
+# Versions match the ones recorded in results/measurement_noise/experiment_settings.json
+stim==1.16.0
+sinter==1.16.0
+pymatching==2.4.0
+numpy
+pandas==2.2.3
+matplotlib==3.10.0
+scipy
+# only needed to open the notebook in Notebooks/
+jupyter

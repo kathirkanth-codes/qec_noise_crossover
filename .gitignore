@@ -1,0 +1,47 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- Secrets (never commit) ----
+.env
+*.key
+*token*
+*secret*
+
+# ---- Folders the scripts create when you run them again ----
+# (the saved results you want to share live in results/)
+crossover_sweep_results/
+crossover_sweep_results_gate0p5/
+refined_100k_gate0p1_results/
+surface_code_T_study/
+measurement_noise_run/
+temp_*/
+
+# ---- Big or temporary files ----
+*.zip
+
+# ---- Personal / drafts (keep on your PC only) ----
+*.docx
+*.doc
+Screenshot*.png
+notes/
+drafts/
+
+# ---- LaTeX build files ----
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
